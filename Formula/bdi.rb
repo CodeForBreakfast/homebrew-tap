@@ -5,25 +5,25 @@ class Bdi < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/CodeForBreakfast/beady-eye/releases/download/v0.53.0/bdi-aarch64-apple-darwin"
-      sha256 "6660dd118ae811c336784b67e066db7c69454044bc8f3b51ab97c3ff37ffcb18"
+      url "https://github.com/CodeForBreakfast/beady-eye/releases/download/v0.54.0/bdi-aarch64-apple-darwin"
+      sha256 "a8f1c4105a8aae59034eef179aad97ec52d6e59d0e4086c00866a4bf2295b21d"
     end
 
     on_intel do
-      url "https://github.com/CodeForBreakfast/beady-eye/releases/download/v0.53.0/bdi-x86_64-apple-darwin"
-      sha256 "cc780d443abea4b87caf33f794b3a4826f29c75fe6d7e34027bc11157f94d08a"
+      url "https://github.com/CodeForBreakfast/beady-eye/releases/download/v0.54.0/bdi-x86_64-apple-darwin"
+      sha256 "ba0b07202ef7c34d589e7cfb724dba867842972eece7450e737aeb7b8c84dd3d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CodeForBreakfast/beady-eye/releases/download/v0.53.0/bdi-aarch64-unknown-linux-musl"
-      sha256 "fba69539b05c7feea75d672d7de11e19e5c069a14c9309557f1edbc1fd15aae2"
+      url "https://github.com/CodeForBreakfast/beady-eye/releases/download/v0.54.0/bdi-aarch64-unknown-linux-musl"
+      sha256 "9b865dbe204f58948f3a8852a74c70c2ad9e80ac226b9f2707cc4db4062e72c4"
     end
 
     on_intel do
-      url "https://github.com/CodeForBreakfast/beady-eye/releases/download/v0.53.0/bdi-x86_64-unknown-linux-musl"
-      sha256 "cb3dade7b8cf5ada9c63ed8c2a296d0987d1d0a9ff93f986854cf461c38425bd"
+      url "https://github.com/CodeForBreakfast/beady-eye/releases/download/v0.54.0/bdi-x86_64-unknown-linux-musl"
+      sha256 "2086c6b6fa7552435086482d730141b1720d6b373e220a0313a0d1e4c86907d1"
     end
   end
 
